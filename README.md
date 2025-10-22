@@ -1,51 +1,137 @@
-﻿Projeto Aplicado – Projeto Loja Social
+# 🛍️ Loja Social
 
+Aplicação móvel desenvolvida no âmbito da unidade curricular **Projeto Aplicado e Programação de Dispositivos Móveis**, do curso de **Engenharia em Sistemas Informáticos** do **IPCA – Escola Superior de Tecnologia** (2024/2025).
 
-# Fase de desenvolvimento Kotlin
+---
 
+## 👥 Equipa de Desenvolvimento (Grupo 11)
+- **Manuel Fernandes** – Líder do grupo  
+- **João Cunha** – Secretário  
+- **Guilherme Azeredo** – Developer  
+- **Afonso Castro** – Developer  
 
+---
 
+## 📱 Sobre o Projeto
 
+A **Loja Social** é uma aplicação Android desenvolvida em **Kotlin**, cujo objetivo é **informatizar a gestão de uma loja social**, tornando o processo de atendimento, doações e controlo de stock mais eficiente e organizado.
 
-# Pontos Importantes
-- Loja social que não controla todo o stock 
-  - Controla a “olho” os itens mais importantes como cobertores e bens essenciais ou itens mais “raros”
-  - Em épocas especiais como o Natal, controlam melhor os brinquedos
+Atualmente, o funcionamento das lojas sociais é frequentemente manual e dependente de registos em papel ou folhas Excel. Este sistema propõe uma **solução digital integrada** que permite:
+- Registar beneficiários e gerir visitas;
+- Controlar o stock de bens essenciais;
+- Gerir doações e voluntários;
+- Facilitar a comunicação entre a administração e a equipa;
+- Gerar relatórios estatísticos para apoio à decisão.
 
-- Os beneficiários têm telemovel, contudo é irrelevante pois a aplicação não é destinada a eles
-- Voluntários:
-  - Comunica com os voluntários por WhatsApp (Possibilidade de integrar uma maneira de enviar mensagens para todos automatizada mente através da app)
-  - A “dona” decide para onde eles vão, mas tenta distribuí-los de forma rotativa.
+---
 
-- Check-In:
-  - Controlar quantas vezes cada beneficiário visita a loja social e se levanta um item.
-  - É feito por agregado familiar (Não recorrem a nada para o comprovar)
-    - Para comprovar, é sugerido recorrer a **número de telemóvel** ou **número de passaporte** (para os beneficiários estrangeiros) ou **número de cartão cidadão** (portugueses.)
+## 🎯 Objetivos Principais
 
-- Fazer algo para agilizar as filas, pois estas por vezes são longas e demoradas
-- Não costumam receber doações monetárias.
-- Utiliza nacionalidades dos beneficiários para estudos
+- Automatizar o **controlo de stock** com alertas visuais de níveis de inventário.  
+- Gerir **check-ins e visitas** de beneficiários e agregados familiares.  
+- Facilitar a **comunicação** entre voluntários e administração.  
+- Produzir **dados estatísticos** sobre o funcionamento da loja e o perfil dos beneficiários.  
+- Garantir uma **interface acessível, multilíngue e intuitiva**.
 
-# Funcionalidades possíveis:
-- ***Check-In de cada beneficiário:***
-  - Beneficiário já registado:
-    - Verifica o beneficiário e o seu agregado familiar.
-    - Verifica o número de visitas desse beneficiário/agregado
-      - Mediante o número de visitas, este terá ou não a liberdade de escolher o item consoante o seu valor (bem essencial)
+---
 
-- Novo Beneficiário:
-  - Regista-se o nome completo, idade, nacionalidade, número de telefone e número de cidadão/passaporte.
-  - Agregado Familiar
-    - Através do passaporte/cartão de cidadão, verifica-se se já existe algum membro dessa família com check-in feito. Caso exista, juntam-se no mesmo agregado familiar.
-  - Adiciona-se um contador com o número de visitas que começa com *0* ou *1* caso leve algum item nessa visita
+## ⚙️ Tecnologias Utilizadas
 
-- ***Voluntários:***
+| Componente | Ferramenta / Tecnologia |
+|-------------|-------------------------|
+| Linguagem | **Kotlin** |
+| IDE | **Android Studio** |
+| Arquitetura | **MVVM (Model–View–ViewModel)** |
+| Base de Dados | **Firebase** |
+| Modelação | **Visual Paradigm** |
+| Metodologia de Trabalho | **Scrum (com reuniões semanais e planeamento em Excel)** |
 
+---
 
+## 📋 Funcionalidades Principais
 
-- ***Stock (épocas especiais e os bens mais necessários):***
-  - Fazer um sistema de stock muito simples e rápido de utilizar:
-    - Os voluntários adicionam itens ao inventário com contadores. Inicialmente de *0*.
-    - Os voluntários encarregues de receber ou oferecer os bens, apenas têm de clicar num botão de + ou – para incrementar ou retirar stock.
-    - Para efeitos de rápida captação e atenção, os itens com baixo stock serão destacados a cor vermelha, stock “médio” a amarelo e os itens com bastante stock serão sublinhados a verde.
-    - A administradora da app ou os próprios voluntários, pode(m) emitir sinais ou avisos para que os voluntários possam saber que itens estão em falta ou com maior necessidade
+### 👤 Gestão de Beneficiários
+- Registo de novos beneficiários e agregados familiares  
+- Histórico de visitas  
+- Check-in e check-out automatizados  
+
+### 🏪 Gestão de Stock
+- Registo de itens e categorias  
+- Atualização automática de quantidades  
+- Alertas para produtos essenciais em baixo stock  
+
+### 💝 Gestão de Doações
+- Registo de novas doações  
+- Histórico e acompanhamento das entregas  
+
+### 👨‍🤝‍👨 Gestão de Voluntários
+- Registo e autenticação de voluntários  
+- Atribuição de tarefas e comunicação interna  
+
+### 📊 Dados Estatísticos
+- Itens mais requisitados  
+- Nacionalidades dominantes  
+- Períodos de maior procura  
+
+---
+
+## 🧩 Estrutura da Aplicação
+
+- **Home Page:** Acesso rápido às principais funções (Beneficiários, Stock, Doações, Estatísticas, Idioma).  
+- **Login e Registo:** Sistema de autenticação simples para voluntários.  
+- **Check-In de Beneficiários:** Processo rápido e automatizado de registo de visitas.  
+- **Gestão de Doações e Stock:** Interfaces dedicadas e intuitivas para inserção e consulta.  
+- **Dados Estatísticos:** Visualização gráfica dos indicadores mais relevantes.  
+
+---
+
+## 📅 Metodologia
+
+O desenvolvimento seguiu a metodologia **Scrum**, com sprints semanais e tarefas distribuídas entre os membros.  
+O projeto foi estruturado em quatro fases:
+1. **Levantamento de Requisitos** (2 semanas)  
+2. **Desenvolvimento** (8 semanas)  
+3. **Testes e Validação** (4 semanas)  
+4. **Implementação e Formação** (2 semanas)  
+
+---
+
+## 🧠 Requisitos do Sistema
+
+- Dispositivo Android 8.0 (Oreo) ou superior  
+- Conexão à Internet (para sincronização com Firebase)  
+- Permissões de armazenamento e rede  
+
+---
+
+## 🔒 Considerações de Segurança
+
+- Dados pessoais dos beneficiários são armazenados com segurança na base de dados Firebase.  
+- A aplicação respeita o princípio de **proteção de dados pessoais** e garante o acesso apenas a utilizadores autenticados.  
+
+---
+
+## 🧾 Conclusão
+
+O projeto **Loja Social** demonstra como a tecnologia pode apoiar iniciativas sociais através da **automação, simplicidade e acessibilidade**.  
+A aplicação melhora significativamente a gestão de recursos e a comunicação interna da loja, tornando os processos mais rápidos, seguros e organizados.
+
+---
+
+## 📚 Referências
+
+- [Kotlin Documentation](https://kotlinlang.org/docs/home.html)  
+- [Visual Paradigm Documentation](https://www.visual-paradigm.com/support/documents)  
+
+---
+
+## 📦 Repositório
+
+Este repositório contém:
+- Código-fonte completo da aplicação Android  
+- Diagramas UML e mockups  
+- Documentação do projeto (relatório e cronograma)  
+
+---
+
+> Projeto desenvolvido para fins académicos — **Instituto Politécnico do Cávado e do Ave (IPCA)** – 2024/2025.
